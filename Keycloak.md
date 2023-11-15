@@ -30,3 +30,8 @@
 ### OpenID Connect
 Некая надстройка над Oauth2, добавляющая слой аутентификации, ID token(JWT), Userinfo эндпоинт.
 
+Protocol Flow
+![image](https://github.com/maxeona/devops_doka/assets/53625941/b454fcb2-a3b9-4a7f-b0fc-de6a9986ab74)
+
+
+
