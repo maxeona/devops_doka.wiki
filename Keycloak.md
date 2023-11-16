@@ -30,7 +30,10 @@
 Некая надстройка над Oauth2, добавляющая слой аутентификации, ID token(JWT), Userinfo эндпоинт. Реализует SSO.
 Часто функционал ID token реализуется в access token
 ![image](https://github.com/maxeona/devops_doka/assets/53625941/b5748943-9ef7-46de-85c2-00b0e0ad7320)
-
+Userinfo эндпоинт  - это эндпоинт, который возвращает доп инфу о пользователе.
+JWT
+Стандарт, описывающий компактный самодостаточный способ передачи инфы в виде json-объекта
+KK исп JWS токены
 
 Protocol Flow
 ![image](https://github.com/maxeona/devops_doka/assets/53625941/b454fcb2-a3b9-4a7f-b0fc-de6a9986ab74)
