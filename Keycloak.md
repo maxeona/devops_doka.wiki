@@ -32,10 +32,14 @@
 ![image](https://github.com/maxeona/devops_doka/assets/53625941/b5748943-9ef7-46de-85c2-00b0e0ad7320)
 Userinfo эндпоинт  - это эндпоинт, который возвращает доп инфу о пользователе.
 JWT
+
+
+
+![image](https://github.com/maxeona/devops_doka/assets/53625941/bc469908-76a7-4c88-a42c-7b1ba59dfbee)
+
 Стандарт, описывающий компактный самодостаточный способ передачи инфы в виде json-объекта
 KK исп JWS токены
 
-![image](https://github.com/maxeona/devops_doka/assets/53625941/bc469908-76a7-4c88-a42c-7b1ba59dfbee)
 
 
 ### Введение в Keycloak
