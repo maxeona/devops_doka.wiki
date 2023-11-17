@@ -35,6 +35,9 @@ JWT
 Стандарт, описывающий компактный самодостаточный способ передачи инфы в виде json-объекта
 KK исп JWS токены
 
+![image](https://github.com/maxeona/devops_doka/assets/53625941/bc469908-76a7-4c88-a42c-7b1ba59dfbee)
+
+
 ### Введение в Keycloak
 ![image](https://github.com/maxeona/devops_doka/assets/53625941/d92f21fb-3f9e-4dd3-840a-741b2d9878ed)
 
