@@ -25,6 +25,9 @@ kubectl get po - статус транслирует кубелет
 
 ![Снимок экрана от 2024-02-12 19-33-08](https://github.com/maxeona/devops_doka/assets/53625941/660aba14-3122-4670-955c-cbdd8674e2e7)
 
+!!!ЭТА ВЕРСИЯ НЕОЧ НРАВ, Т.К НЕ ПОКАЗАНЫ КУБЕЛЕТ И БУК ПРОКСИ НА МАСТЕР НОДЕ
+![image](https://github.com/maxeona/devops_doka/assets/53625941/90fdf735-ad54-4836-98dd-aef705b653f4)
+
 
 ![image](https://github.com/maxeona/devops_doka/assets/53625941/a1cbd284-f28f-449c-9495-6eab1b853c76)
 
