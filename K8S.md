@@ -9,6 +9,7 @@
 1. *   Node controller
 1. *   Replication controller
 1. *   Endpoints controller 
+etc
 * Scheduler
 * Kubelet
 * Kube-proxy
