@@ -13,10 +13,10 @@ etc
 Каждый контроллер, контролирует состояние сущности, за который он отвечает.
 GarbageCollector -сборщик мусора
 * Scheduler - назначает PODы на ноды, учитывая:
-1. 1. * QoS
-1. 1. * Affinity/anti-affinity
-1. 1. * Reguested resources
-1.      Priority class
+1. * QoS
+1. * Affinity/anti-affinity
+1. * Reguested resources
+1. * Priority class
 * Kubelet
 * Kube-proxy
 ![Снимок экрана от 2024-02-12 15-34-18](https://github.com/maxeona/devops_doka/assets/53625941/52d47011-1377-45c2-961c-246770ce5dde)
