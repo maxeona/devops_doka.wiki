@@ -30,4 +30,6 @@ kubectl get po - статус транслирует кубелет
 
 
 ![image](https://github.com/maxeona/devops_doka/assets/53625941/a1cbd284-f28f-449c-9495-6eab1b853c76)
+ 
 
+## Kubectl
