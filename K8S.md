@@ -93,3 +93,8 @@ API-сервер обслуживает операции REST и предост�
 ## Scheduler
 ## Kubelet
 ## Kube-proxy
+
+# Network k8s
+## Network CNI
+## DNS
+## Certificate K8S
