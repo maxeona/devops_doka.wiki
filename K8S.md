@@ -89,3 +89,7 @@ API-сервер обслуживает операции REST и предост�
 
 
 ## etcd
+## Controller manager
+## Scheduler
+## Kubelet
+## Kube-proxy
