@@ -32,8 +32,24 @@ kubectl get po - статус транслирует кубелет
 ![image](https://github.com/maxeona/devops_doka/assets/53625941/a1cbd284-f28f-449c-9495-6eab1b853c76)
  
 
+https://habr.com/ru/companies/flant/articles/342658/
+
 ## Kubectl
 Kubectl — это инструмент командной строки для управления кластерами Kubernetes. kubectl ищет файл config в директории $HOME/.kube. Вы можете указать другие файлы [kubeconfig](https://kubernetes.io/docs/concepts/configuration/organize-cluster-access-kubeconfig/), установив переменную окружения KUBECONFIG или флаг [--kubeconfig](https://kubernetes.io/docs/concepts/configuration/organize-cluster-access-kubeconfig/) 
 Наиболее распространенный способ отправки HTTP-запросов к API Kubernetes.
 
-https://habr.com/ru/companies/flant/articles/342658/
+Этапы выполнения команды от kubectl до процессов в кластере:
+Исходники(До лучших времен, когда я выучу го)
+https://github.com/kubernetes/kubernetes/tree/701d6536a2584fbf4decdee38c81bc443d21df74/pkg/kubectl/cmd 
+1) Команда
+kubectl run --image=nginx --replicas=3 
+                       ↓ 
+2) Валидация на стороне клиента (проверка названия образа, аргументов, проверка наличия ресурса в кубе и тд .тп)
+Цель: Так улучшается производительность системы — благодаря снижению ненужной нагрузки.
+                       ↓ 
+3) Составление HTTP-запроса, который будет отправлен в kube-apiserver. Использует генераторы - абстракцию, реализующая сериализацию.
+Разобравшись, что мы хотим создать Deployment(kubectl вычисляет тип ресурса), kubectl воспользуется генератором DeploymentV1Beta1 для создания [runtime-объекта](https://github.com/kubernetes/kubernetes/blob/7650665059e65b4b22375d1e28da5306536a12fb/pkg/kubectl/run.go#L59) из предоставленных параметров. Runtime object — это обобщающий термин для ресурса.
+Почти для каждой сущности, есть свой генератор. И когда kubectl вычисляет нужный, он использует определенный метод
+![Снимок экрана от 2024-02-14 16-02-00](https://github.com/maxeona/devops_doka/assets/53625941/e3f64240-7e84-4511-892f-891b86c0f524)
+
+
