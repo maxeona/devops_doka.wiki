@@ -105,3 +105,4 @@ API-сервер обслуживает операции REST и предост�
 ## Certificate K8S
 ## RBAC
 # Storage K8S
+## PVC and PV
