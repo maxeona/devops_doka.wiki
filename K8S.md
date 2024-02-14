@@ -94,7 +94,14 @@ API-сервер обслуживает операции REST и предост�
 ## Kubelet
 ## Kube-proxy
 
-# Network k8s
+# Network K8S
 ## Network CNI
 ## DNS
+
+# Objects in K8S
+## Service
+## Ingress
+# Secure in K8S
 ## Certificate K8S
+## RBAC
+# Storage K8S
