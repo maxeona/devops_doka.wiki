@@ -90,6 +90,7 @@ API-сервер обслуживает операции REST и предост�
 https://habr.com/ru/companies/flant/articles/735718/
 
 ## etcd
+https://learnk8s.io/etcd-kubernetes
 etcd — это быстрая, надёжная и устойчивая к сбоям key-value база данных. Она лежит в основе Kubernetes и является неотъемлемой частью его control-plane, именно поэтому критически важно уметь бэкапить и восстанавливать работоспособность как отдельных нод, так и всего etcd-кластера.
 Ports:
 2379 for client requests
