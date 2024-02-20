@@ -95,7 +95,10 @@ etcd — это быстрая, надёжная и устойчивая к сб
 Ports:
 2379 for client requests
 2380 for peer communication(use between nodes in cluster etcd)
+Как Kubernetes API хранит данные в etcd?
+Небольшое исследование показывает, что почти все данные Kubernetes имеют префикс /registry
 
+https://kubernetes.io/docs/setup/production-environment/tools/kubeadm/setup-ha-etcd-with-kubeadm/
 ## Controller manager
 ## Scheduler
 ## Kubelet
