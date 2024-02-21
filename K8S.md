@@ -105,6 +105,8 @@ https://kubernetes.io/docs/setup/production-environment/tools/kubeadm/setup-ha-e
 
 
 ## Scheduler
+Отслеживает события, и пытается привести состояние к нужному. Он отбирает поды с пустым полем NodeName в PodSpec и пытается найти подходящий узел, на который можно назначить под. Для поиска подходящего узла используется специальный алгоритм планирования.
+
 ## Kubelet
 ## Kube-proxy
 
