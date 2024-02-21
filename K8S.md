@@ -100,6 +100,10 @@ Ports:
 Производительность которого зависит от времени ответа записи на диск.
 https://kubernetes.io/docs/setup/production-environment/tools/kubeadm/setup-ha-etcd-with-kubeadm/
 ## Controller manager
+Это асинхронный скрипт, сверяющий текущее состояние системы куба с желаемым. Каждый контроллер отвечает за свою небольшую часть и запускается компонентом kube-controller-manager.
+После того, как запись с Deployment сохранена в etcd и инициализирована, он становится видимой в kube-apiserver. Когда появляется новый ресурс, его обнаруживает контроллер.
+
+
 ## Scheduler
 ## Kubelet
 ## Kube-proxy
