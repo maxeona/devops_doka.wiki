@@ -132,6 +132,7 @@ VXLAN-инкапсуляция L2 в UDP пакеты
 ## Certificate K8S
 ![image](https://github.com/maxeona/devops_doka/assets/53625941/b3119cd5-3af0-4eaa-8373-b5464f34cb82)
 
+https://docs.starlingx.io/security/kubernetes/kubernetes-certificates-f4196d7cae9c.html
 
 ## RBAC
 # Storage K8S
