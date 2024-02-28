@@ -130,6 +130,7 @@ VXLAN-инкапсуляция L2 в UDP пакеты
 ## Ingress
 # Secure in K8S
 ## Certificate K8S
+https://habrastorage.org/r/w1560/getpro/habr/upload_files/71c/855/90a/71c85590aa81bd4ae4921666c9b3fee6.png
 ## RBAC
 # Storage K8S
 ## PVC and PV
