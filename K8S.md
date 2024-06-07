@@ -128,6 +128,12 @@ VXLAN-инкапсуляция L2 в UDP пакеты
 # Objects in K8S
 ## Service
 ## Ingress
+## ConfigMap
+## Secrets
+
+![Снимок экрана от 2024-06-07 15-59-16](https://github.com/maxeona/devops_doka/assets/53625941/05e5e046-1a6f-493e-81bb-93e0d2ec6840)
+
+
 # Secure in K8S
 ## Certificate K8S
 ![image](https://github.com/maxeona/devops_doka/assets/53625941/b3119cd5-3af0-4eaa-8373-b5464f34cb82)
