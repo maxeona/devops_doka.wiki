@@ -133,6 +133,7 @@ VXLAN-инкапсуляция L2 в UDP пакеты
 
 ![Снимок экрана от 2024-06-07 15-59-16](https://github.com/maxeona/devops_doka/assets/53625941/05e5e046-1a6f-493e-81bb-93e0d2ec6840)
 
+You cannot use ConfigMaps or Secrets with static Pod
 
 # Secure in K8S
 ## Certificate K8S
